@@ -1,5 +1,5 @@
 # 🔨  Services
-We define services as a Class which implemented ServerServiceInterface.
+We define service as a Class which implementes ServerServiceInterface.
 
 services will lunch in series after topoSorting. and would be available Serendip.Server.services
 
