@@ -5,8 +5,9 @@ Serendip is a Node.js web service framework written in typescript. and of course
 
 
 ## Guids 
-* [Services](https://github.com/m-esm/serendip/wiki/Services)
-* Authentication
+* 📁 [Serving static files](https://github.com/m-esm/serendip/wiki/Serving-static-files)
+* 🔨 [Services](https://github.com/m-esm/serendip/wiki/Services)
+* 🔑 [Authentication](https://github.com/m-esm/serendip/wiki/Authentication)
 * Database
 * Email
 * Sms
