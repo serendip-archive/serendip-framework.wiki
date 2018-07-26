@@ -1,12 +1,12 @@
 ![](https://serendip.agency/Themes/serendip.agency/assets/svg/logo-main.svg)
 ___
-# Welcome to the serendip wiki!
-Serendip is a Node.js web service framework written in typescript. and of course you can use it in your javascript projects.
+# Welcome to the Serendip wiki!
+Serendip is a Node.js web service framework written in typescript. and of course, you can use it in your javascript projects.
 
 
 ## Guids 
 * [Services](https://github.com/m-esm/serendip/wiki/Services)
-* Authenctication
+* Authentication
 * Database
 * Email
 * Sms
@@ -17,7 +17,7 @@ Serendip is a Node.js web service framework written in typescript. and of course
 * Router
 
 ### Installing
-Assuming you’ve already installed Node.js, create a directory to hold your application, and make that your working directory.
+Assuming you’ve already installed Node.js, create a directory to hold your pplication, and make that your working directory.
 ```
 $ mkdir myapp
 $ cd myapp
