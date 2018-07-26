@@ -41,7 +41,7 @@ $ npm install express --no-save
 ```
 ### helloWorld.js
 ```
-var serendip = require('serendip.js');
+var serendip = require('serendip');
 
 class fooController {
 
