@@ -25,12 +25,23 @@ export interface AuthServiceOptionsInterface {
 }
 ```
 ### usage
-```
-var serendip = require('serendip');
+```javascript
+var serendip = require('..');
+
+
 serendip.DbService.configure({
     mongoDb: 'serendipTests',
     mongoUrl: 'mongodb://localhost:27017'
 })
+
+serendip.AuthService.configure({
+    emailConfirmationRequired: false,
+    maxTokenCount: 20,
+    mobileConfirmationRequired: false,
+    smsProvider: null,
+    tokenExpireIn: 30000
+});
+
 serendip.start({
     services: [serendip.AuthService, serendip.EmailService, serendip.ViewEngineService, serendip.DbService],
     controllers: [serendip.AuthController],
@@ -43,7 +54,41 @@ serendip.start({
 ```
 ### Oauth2
 Serendip implements some of OAuth2.0 Grant Types. The OAuth 2.0 framework specifies several grant types for different use cases, as well as a framework for creating new grant types.
+...
+#### Register account 
+curl:
+```curl 
+curl -X POST \
+  http://localhost:3000/api/auth/register \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d 'username=mickey_mouse&password=Hard_Pa2ssWord&mobile=09129876543'
+```
+jquery AJAX:
+```javascript
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "http://localhost:3000/api/auth/register",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/x-www-form-urlencoded",
+  },
+  "data": {
+     // required
+    "username": "mickey_mouse",
+     // required
+    "password": "Hard_Pa2ssWord",
+    // optional | required if mobileConfirmationRequired is set to true
+    "mobile": "09129876543",
+    // optional | required if emailConfirmationRequired is set to true
+    "email": "email@example.com",
+  }
+}
 
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
+```
 #### Password Grant Type
 example:
 ```curl
