@@ -14,7 +14,7 @@ Serendip is a Node.js web service framework written in typescript. and of course
 * 📠 Fax | [ 🌐 fax.ir](http://fax.ir) به همراه سرویس ارسال فکس برای داخل ایران از 
 * 🌟 Clustering | running serendip on multiple cpu cores 
 * 🔐 Https
-* 🛡  Cors
+* 🛡  Cross-Origin Resource Sharing (CORS)
 * 😨 Controller and Router
 
 ### Installing
